@@ -1,15 +1,17 @@
 class Solution:
     def secondLargest(self, nums):
-        largest = nums[0]
-        second_largest = nums[0]
+        num1 = nums[0]
+        num2 = nums[0]
         for i in range(0, n):
-            if nums[i] > largest:
-                largest = (nums[i])
-            elif nums[i] > second_largest and nums[i] < largest:
-                second_largest = largest
-                largest = nums[i]
-
-        return second_largest
+            if nums[i] > num1:
+                num1 = (nums[i])
+            elif nums[i] > num2 and nums[i] < num1:
+                num2 = num1
+                num1 = nums[i]
+        if num2 < num1:
+            return num2
+        elif num1 < num2:
+            return num1
     
 
 nums = [2, 4, 6, 3, 8]
