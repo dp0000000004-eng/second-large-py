@@ -1,5 +1,9 @@
 class Solution:
     def secondLargest(self, nums):
+        if len(nums) < 2:
+            return None
+        
+        
         num1 = nums[0]
         num2 = nums[0]
         for i in range(0, n):
